@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+.conda/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & caches (NOT to be committed)
+/data/raw/
+/data/processed/
+/outputs/
+
+# Model weights & caches
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+
+# OS
+.DS_Store
+Thumbs.db
